@@ -1,0 +1,14 @@
+/home/marcello/cursos/dotnet-playground/Banco/bin/Debug/net8.0/Banco
+/home/marcello/cursos/dotnet-playground/Banco/bin/Debug/net8.0/Banco.deps.json
+/home/marcello/cursos/dotnet-playground/Banco/bin/Debug/net8.0/Banco.runtimeconfig.json
+/home/marcello/cursos/dotnet-playground/Banco/bin/Debug/net8.0/Banco.dll
+/home/marcello/cursos/dotnet-playground/Banco/bin/Debug/net8.0/Banco.pdb
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.GeneratedMSBuildEditorConfig.editorconfig
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.AssemblyInfoInputs.cache
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.AssemblyInfo.cs
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.csproj.CoreCompileInputs.cache
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.dll
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/refint/Banco.dll
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.pdb
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/Banco.genruntimeconfig.cache
+/home/marcello/cursos/dotnet-playground/Banco/obj/Debug/net8.0/ref/Banco.dll

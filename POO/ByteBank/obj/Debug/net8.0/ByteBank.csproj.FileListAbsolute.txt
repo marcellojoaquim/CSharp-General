@@ -1,0 +1,14 @@
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/bin/Debug/net8.0/ByteBank
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/bin/Debug/net8.0/ByteBank.deps.json
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/bin/Debug/net8.0/ByteBank.runtimeconfig.json
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/bin/Debug/net8.0/ByteBank.dll
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/bin/Debug/net8.0/ByteBank.pdb
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.GeneratedMSBuildEditorConfig.editorconfig
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.AssemblyInfoInputs.cache
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.AssemblyInfo.cs
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.csproj.CoreCompileInputs.cache
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.dll
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/refint/ByteBank.dll
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.pdb
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ByteBank.genruntimeconfig.cache
+/home/marcello/cursos/dotnet-playground/POO/ByteBank/obj/Debug/net8.0/ref/ByteBank.dll

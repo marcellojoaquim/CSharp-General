@@ -1,0 +1,14 @@
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/bin/Debug/net8.0/OrientacaoObjetos
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/bin/Debug/net8.0/OrientacaoObjetos.deps.json
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/bin/Debug/net8.0/OrientacaoObjetos.runtimeconfig.json
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/bin/Debug/net8.0/OrientacaoObjetos.dll
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/bin/Debug/net8.0/OrientacaoObjetos.pdb
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.GeneratedMSBuildEditorConfig.editorconfig
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.AssemblyInfoInputs.cache
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.AssemblyInfo.cs
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.csproj.CoreCompileInputs.cache
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.dll
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/refint/OrientacaoObjetos.dll
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.pdb
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/OrientacaoObjetos.genruntimeconfig.cache
+/home/marcello/cursos/dotnet-playground/OrientacaoObjetos/obj/Debug/net8.0/ref/OrientacaoObjetos.dll
