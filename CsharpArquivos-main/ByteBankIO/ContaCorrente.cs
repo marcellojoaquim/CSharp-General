@@ -43,5 +43,15 @@ namespace ByteBankIO
 
             Saldo += valor;
         }
+
+        public override string ToString()
+        {
+            return
+            "Conta do " + Titular.Nome
+            + " " + "Numero: " + Numero
+            + " " + "Agencia: " + Agencia
+            + " " + "Saldo: " + Saldo;
+        }
+
     }
 }
