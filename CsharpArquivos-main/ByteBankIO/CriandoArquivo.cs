@@ -33,4 +33,21 @@ partial class Program
     }
   }
 
+  static void TestarEscrita(string value)
+  {
+    var caminhoNovoArquivo = "../teste.txt";
+
+    using (var fluxoArquivo = new FileStream(caminhoNovoArquivo, FileMode.Create))
+    using (var escritor = new StreamWriter(fluxoArquivo))
+    {
+      for (int i = 0; i < 1000000; i++)
+      {
+        escritor.WriteLine(value + $"{i}");
+        escritor.Flush(); //despeja o buffer no stream
+        Console.WriteLine($"{i}");
+        Console.ReadLine();
+      }
+    }
+  }
+
 }
