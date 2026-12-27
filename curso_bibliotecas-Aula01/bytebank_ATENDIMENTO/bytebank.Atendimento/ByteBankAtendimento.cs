@@ -1,19 +1,30 @@
-﻿using bytebank.Modelos.Conta;
+﻿using System.Xml.Serialization;
+using bytebank.Modelos.Conta;
 using bytebank_ATENDIMENTO.bytebank.Exceptions;
 using Newtonsoft.Json;
 
 namespace bytebank_ATENDIMENTO.bytebank.Atendimento
 {
-    #nullable disable
-    internal  class ByteBankAtendimento
+#nullable disable
+    internal class ByteBankAtendimento
     {
 
         private List<ContaCorrente> _listaDeContas = new List<ContaCorrente>(){
-          new ContaCorrente(95, "123456-X"){Saldo=100,Titular = new Cliente{Cpf="11111",Nome ="Henrique"}},
-          new ContaCorrente(95, "951258-X"){Saldo=200,Titular = new Cliente{Cpf="22222",Nome ="Pedro"}},
-          new ContaCorrente(94, "987321-W"){Saldo=60,Titular = new Cliente{Cpf="33333",Nome ="Marisa"}}
+            new ContaCorrente(95, "123456-X"){Saldo=100,Titular = new Cliente{Cpf="11111",Nome ="Henrique"}},
+            new ContaCorrente(95, "951258-X"){Saldo=200,Titular = new Cliente{Cpf="22222",Nome ="Pedro"}},
+            new ContaCorrente(94, "987321-W"){Saldo=60,Titular = new Cliente{Cpf="33333",Nome ="Marisa"}},
+            new ContaCorrente(101, "112233-A"){Saldo=150,Titular = new Cliente{Cpf="11111",Nome ="Lucas"}},
+            new ContaCorrente(102, "223344-B"){Saldo=320,Titular = new Cliente{Cpf="22222",Nome ="Beatriz"}},
+            new ContaCorrente(103, "334455-C"){Saldo=85,Titular = new Cliente{Cpf="44444",Nome ="Rafael"}},
+            new ContaCorrente(104, "445566-D"){Saldo=1200,Titular = new Cliente{Cpf="55555",Nome ="Camila"}},
+            new ContaCorrente(105, "556677-E"){Saldo=45,Titular = new Cliente{Cpf="66666",Nome ="Diego"}},
+            new ContaCorrente(106, "667788-F"){Saldo=780,Titular = new Cliente{Cpf="77777",Nome ="Fernanda"}},
+            new ContaCorrente(107, "778899-G"){Saldo=210,Titular = new Cliente{Cpf="88888",Nome ="Gustavo"}},
+            new ContaCorrente(108, "889900-H"){Saldo=540,Titular = new Cliente{Cpf="99999",Nome ="Helena"}},
+            new ContaCorrente(109, "102030-J"){Saldo=95,Titular = new Cliente{Cpf="12121",Nome ="Igor"}},
+            new ContaCorrente(110, "304050-K"){Saldo=1650,Titular = new Cliente{Cpf="34343",Nome ="Juliana"}}
         };
-           
+
 
         public void AtendimentoCliente()
         {
@@ -31,7 +42,8 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
                     Console.WriteLine("===4 - Ordenar Contas       ===");
                     Console.WriteLine("===5 - Pesquisar Conta      ===");
                     Console.WriteLine("===6 - Exportar Contas      ===");
-                    Console.WriteLine("===7 - Sair do Sistema      ===");
+                    Console.WriteLine("===7 - Exportar XML         ===");
+                    Console.WriteLine("===8 - Sair do Sistema      ===");
                     Console.WriteLine("===============================");
                     Console.WriteLine("\n\n");
                     Console.Write("Digite a opção desejada: ");
@@ -60,11 +72,14 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
                             break;
                         case '5':
                             PesquisarContas();
-                            break;                  
+                            break;
                         case '6':
                             ExportarContas();
                             break;
                         case '7':
+                            ExportarXml();
+                            break;
+                        case '8':
                             EncerrarAplicacao();
                             break;
                         default:
@@ -76,6 +91,45 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
             catch (ByteBankException excecao)
             {
                 Console.WriteLine($"{excecao.Message}");
+            }
+        }
+
+        private void ExportarXml()
+        {
+            Console.Clear();
+            Console.WriteLine("===============================");
+            Console.WriteLine("===     EXPORTAR XML        ===");
+            Console.WriteLine("===============================");
+            Console.WriteLine("\n");
+
+            if (_listaDeContas.Count <= 0)
+            {
+                Console.WriteLine("... Não existe dados para exportação...");
+                Console.ReadKey();
+            }
+            else
+            {
+                var contasXml = new XmlSerializer(typeof(List<ContaCorrente>));
+                try
+                {
+                    var pastaDestino = Path.Combine("..", "bytebank_ATENDIMENTO", "Exports");
+                    var caminhoCompleto = Path.Combine(pastaDestino, "contasExportadas.xml");
+                    Directory.CreateDirectory(pastaDestino);
+
+                    using (var fs = new FileStream(caminhoCompleto, FileMode.Create))
+                    using (StreamWriter streamWriter = new StreamWriter(fs))
+                    {
+                        contasXml.Serialize(streamWriter, _listaDeContas);
+                    }
+                    Console.WriteLine("../../bytebank_ATENDIMENTO/Exports/");
+                    Console.ReadKey();
+                }
+                catch (Exception e)
+                {
+
+                    throw new ByteBankException(e.Message);
+                    Console.ReadKey();
+                }
             }
         }
 
@@ -98,13 +152,16 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
                     Formatting.Indented);
                 try
                 {
-                    FileStream fs = new FileStream(@"c:\tmp\export\contas.json", 
-                        FileMode.Create);
+                    var pastaDestino = Path.Combine("..", "bytebank_ATENDIMENTO", "Exports");
+                    var caminhoCompleto = Path.Combine(pastaDestino, "contasExportadas.json");
+                    Directory.CreateDirectory(pastaDestino);
+
+                    using (var fs = new FileStream(caminhoCompleto, FileMode.Create))
                     using (StreamWriter streamwriter = new StreamWriter(fs))
                     {
                         streamwriter.WriteLine(json);
                     }
-                    Console.WriteLine(@"Arquivo salvo em c:\tmp\export\");
+                    Console.WriteLine("../../bytebank_ATENDIMENTO/Exports/");
                     Console.ReadKey();
                 }
                 catch (Exception excecao)
